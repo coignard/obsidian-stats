@@ -2,6 +2,8 @@
 
 Stats is an Obsidian plugin that shows a GitHub-style activity graph for your daily notes.
 
+<img width="886" height="641" alt="Stats" src="https://github.com/user-attachments/assets/88836944-f4ef-4cd0-a0a7-b492f2b4eecb" />
+
 ## How to Install
 
 1.  Open **Settings** in Obsidian.
