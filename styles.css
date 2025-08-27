@@ -1,0 +1,40 @@
+.stats-container {
+    gap: 4px;
+}
+
+.stat-day-square {
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    position: relative;
+}
+
+.workspace-leaf-content > .stats-container {
+    display: flex;
+    justify-content: center;
+    margin-top: -4px;
+    position: relative;
+    z-index: 1;
+}
+
+.view-header-title-container .stats-container {
+    display: flex;
+    margin-left: 8px;
+    align-items: center;
+}
+
+.theme-dark .stat-day-square {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.theme-dark .stat-day-square[style*="background-color: rgb(235, 237, 240)"] {
+    background-color: transparent !important;
+}
+
+.theme-light .stat-day-square {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.stat-day-square.is-active-note-day {
+    border: 1.25px solid white;
+}

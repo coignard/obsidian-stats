@@ -1,0 +1,13 @@
+{
+    "id": "stats",
+    "name": "Stats",
+    "version": "1.0.0",
+    "minAppVersion": "1.18.10",
+    "description": "Display activity statistics in a GitHub-like graph for your daily notes.",
+    "author": "René Coignard",
+    "authorUrl": "https://github.com/coignard",
+    "isDesktopOnly": false,
+    "fundingUrl": {
+        "Ko-fi": "https://ko-fi.com/coignard"
+    }
+}
